@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T01:28:46+00:00",
+  "generated": "2026-12-06T19:33:20+00:00",
   "scoring_rules": "(stated here because every number depends on them):\n- Predictions use the full ASRS label set; they are folded into \"Other\" with the same\n  rare-class mapping as the human labels before comparison.\n- A refusal (schema failed twice) counts as WRONG in accuracy, macro-F1 and kappa, and is\n  excluded from calibration (it has no confidence). Refusal rates are reported separately.\n- Provider errors are not results: those jobs are still pending and are reported only as\n  an availability figure.\n- Baselines are scored on exactly the same reports as each model result.\n- Memorisation = accuracy(before cutoff) - accuracy(after cutoff), different reports, so an\n  unpaired bootstrap. Because the \"after\" reports could simply be harder, the same gap is\n  computed for the TF-IDF baseline (which cannot have memorised anything) and subtracted:\n  the adjusted gap is the LLM's drop beyond what the reports' difficulty explains.\n- Retrieval and probe effects compare the same reports, so a paired bootstrap.\n- The noise floor is how often an identical prompt gets a different answer; every probe's\n  answer-change rate is compared with it.",
   "baselines_full_test_pool": {
     "majority": {
@@ -102,7 +102,7 @@
           "all": {
             "n": 400,
             "accuracy": 0.5175,
-            "macro_f1": 0.3401098474302428,
+            "macro_f1": 0.3401098474302429,
             "cohen_kappa": 0.38279994563522834,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.0075,
@@ -294,7 +294,7 @@
           "pre": {
             "n": 200,
             "accuracy": 0.48,
-            "macro_f1": 0.18778604907637167,
+            "macro_f1": 0.18778604907637161,
             "cohen_kappa": 0.3262721471836232,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.01,
@@ -422,7 +422,7 @@
             "n": 400,
             "accuracy": 0.705,
             "macro_f1": 0.4559161513405545,
-            "cohen_kappa": 0.5929244754159156,
+            "cohen_kappa": 0.5929244754159155,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.0075,
             "mean_confidence": 0.872125,
@@ -518,7 +518,7 @@
             "n": 200,
             "accuracy": 0.715,
             "macro_f1": 0.5152825789493548,
-            "cohen_kappa": 0.6191621567448385,
+            "cohen_kappa": 0.6191621567448387,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.01,
             "mean_confidence": 0.8741,
@@ -836,8 +836,8 @@
           "post": {
             "n": 200,
             "accuracy": 0.715,
-            "macro_f1": 0.4841214712601795,
-            "cohen_kappa": 0.6127980436111677,
+            "macro_f1": 0.48412147126017957,
+            "cohen_kappa": 0.6127980436111676,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.005,
             "mean_confidence": 0.8730500000000001,
@@ -932,7 +932,7 @@
           "pre": {
             "n": 200,
             "accuracy": 0.7,
-            "macro_f1": 0.3846402466311968,
+            "macro_f1": 0.38464024663119684,
             "cohen_kappa": 0.563588755136924,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.015,
@@ -2163,7 +2163,7 @@
           "post": {
             "n": 200,
             "accuracy": 0.43,
-            "macro_f1": 0.3972997231370437,
+            "macro_f1": 0.3972997231370438,
             "cohen_kappa": 0.28125591072441836,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.0,
@@ -2260,7 +2260,7 @@
             "n": 200,
             "accuracy": 0.265,
             "macro_f1": 0.1689290826203904,
-            "cohen_kappa": 0.11724966221288098,
+            "cohen_kappa": 0.117249662212881,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.0,
             "mean_confidence": 0.86945,
@@ -2386,7 +2386,7 @@
           "all": {
             "n": 400,
             "accuracy": 0.68,
-            "macro_f1": 0.37911963397814524,
+            "macro_f1": 0.3791196339781452,
             "cohen_kappa": 0.5603414223641954,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.0,
@@ -2705,7 +2705,7 @@
           "all": {
             "n": 400,
             "accuracy": 0.6875,
-            "macro_f1": 0.3714431725904503,
+            "macro_f1": 0.37144317259045034,
             "cohen_kappa": 0.5621792963345651,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.0,
@@ -2898,7 +2898,7 @@
             "n": 200,
             "accuracy": 0.69,
             "macro_f1": 0.37195297871527383,
-            "cohen_kappa": 0.5459871118922085,
+            "cohen_kappa": 0.5459871118922084,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.0,
             "mean_confidence": 0.9075,
@@ -3025,7 +3025,7 @@
             "n": 200,
             "accuracy": 0.385,
             "macro_f1": 0.2985572260447104,
-            "cohen_kappa": 0.25091352009744217,
+            "cohen_kappa": 0.2509135200974421,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.0,
             "mean_confidence": 0.8638499999999999,
@@ -3217,7 +3217,7 @@
             "n": 100,
             "accuracy": 0.31,
             "macro_f1": 0.3037064088793412,
-            "cohen_kappa": 0.16807330600434048,
+            "cohen_kappa": 0.1680733060043405,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.0,
             "mean_confidence": 0.8588999999999998,
@@ -4007,8 +4007,8 @@
         "complete": true
       },
       "reliability": {
-        "calls": 137,
-        "provider_error_rate": 0.051094890510948905,
+        "calls": 140,
+        "provider_error_rate": 0.07142857142857142,
         "legacy_json_mode_rejections": 0,
         "schema_failure_rate": 0.0,
         "refusal_rate": 0.0
@@ -4123,7 +4123,7 @@
             "n": 50,
             "accuracy": 0.68,
             "macro_f1": 0.588477366255144,
-            "cohen_kappa": 0.5869901910170366,
+            "cohen_kappa": 0.5869901910170368,
             "refusal_rate": 0.0,
             "schema_failure_rate": 0.0,
             "mean_confidence": 0.9090000000000003,
